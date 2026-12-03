@@ -34,3 +34,9 @@ These thing should improve the performance, both in terms of running and UX
         - [ ] Setting to disable this
 - [ ] Add an optional advanced search popup view
   - This could have the user set the console from a dropdown along with region etc.
+
+
+## Future Roadmap
+- [ ] A search option for your own collection could be added
+  - Needs definition of how the user ID is determined or do you need to input it or store it etc.
+    - Intention being that even in the future no data is collected from users
